@@ -1,5 +1,7 @@
 # Applied AI Solutions for Business and Technology<br>
 **Krishna Priya Kondeti**<br>
+**CIS 5523 | SBU Worldwide Campus**<br>
+**Ph.D. in Management Science**<br>
 <br>
 ## Reflection<br>
 **What I learned across all modules:** This course taught me how to take a machine learning problem from raw data to an evaluated model. I reviewed core machine learning concepts, then built and compared classification models, support vector machines, and decision trees. I also learned that more advanced techniques do not automatically give better results: in the dimensionality reduction project, PCA sped up one model but slowed down another. In the final projects I built a neural network with Keras and an end-to-end natural language processing pipeline that classified SMS messages as spam or ham with about 98% test accuracy.<br>
